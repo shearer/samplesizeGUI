@@ -1,0 +1,19 @@
+Package: samplesizeGUI
+Type: Package
+Title: Interactive Sample Size Calculator
+Version: 0.1.0
+Authors@R:
+    person("Ralph", "Scherer", , "shearer.ra76@gmail.com", role = c("aut", "cre"))
+Description: Provides a 'Shiny' web application for interactive sample size
+    calculations. Covers two-sample t-tests (paired, unpaired, balanced,
+    unbalanced, equal and unequal variances) and the Wilcoxon-Mann-Whitney
+    test for ordered categorical responses, adjusting for ties (Zhao et al.
+    2008, <doi:10.1002/sim.3985>).
+License: GPL (>= 2)
+Imports:
+    shiny (>= 1.7.0),
+    samplesize,
+    ggplot2 (>= 3.4.0),
+    scales (>= 1.2.0)
+Encoding: UTF-8
+RoxygenNote: 7.3.2
